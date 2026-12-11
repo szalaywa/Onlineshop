@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alpenladen – Onlineshop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="logo">🏔️ Alpenladen</a>
+    <input id="search" type="search" placeholder="Produkte suchen …" aria-label="Suche">
+    <button id="cartBtn" class="btn">🛒 Warenkorb <span id="cartCount" class="badge">0</span></button>
+  </header>
+
+  <nav id="categories" class="cats" aria-label="Kategorien"></nav>
+
+  <main id="view"></main>
+
+  <aside id="cart" class="drawer" hidden>
+    <div class="drawer-head">
+      <h2>Warenkorb</h2>
+      <button class="btn ghost" data-close aria-label="Schließen">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total">Summe: <strong id="cartTotal">€ 0,00</strong></div>
+      <button id="toCheckout" class="btn primary">Zur Kasse</button>
+    </div>
+  </aside>
+  <div id="backdrop" hidden></div>
+
+  <footer class="footer">© Alpenladen · Demo-Shop · <a href="admin.html">Admin</a></footer>
+  <script src="common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

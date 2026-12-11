@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alpenladen – Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="./" class="logo">🏔️ Alpenladen · Admin</a>
+    <span class="grow"></span>
+    <button id="logout" class="btn" hidden>Abmelden</button>
+  </header>
+  <main id="view">
+    <form id="login" class="panel" style="max-width:360px;margin:3rem auto">
+      <h2>Anmelden</h2>
+      <label>Admin-Passwort<input id="pw" type="password" required autocomplete="current-password"></label>
+      <p id="loginErr" class="err"></p>
+      <button class="btn primary">Anmelden</button>
+    </form>
+    <div id="dash" hidden>
+      <div class="row" style="margin-bottom:1rem">
+        <button class="btn primary" data-tab="orders">Bestellungen</button>
+        <button class="btn" data-tab="products">Produkte</button>
+      </div>
+      <section id="orders"></section>
+      <section id="products" hidden></section>
+    </div>
+  </main>
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
